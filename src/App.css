@@ -1,42 +1,121 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 2rem 1.25rem;
+}
+
+.panel {
+  width: min(760px, 100%);
+  background: linear-gradient(160deg, #fffdf8 0%, #f8f4ec 100%);
+  border: 1px solid #dbcdb5;
+  border-radius: 18px;
+  box-shadow: 0 18px 36px rgba(40, 24, 0, 0.14);
   padding: 2rem;
-  text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.eyebrow {
+  margin: 0;
+  color: #7b5e28;
+  letter-spacing: 0.06em;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+h1 {
+  margin: 0.35rem 0 0;
+  color: #2f2413;
+  font-size: clamp(1.5rem, 2vw + 1rem, 2.2rem);
+  line-height: 1.2;
+}
+
+.description {
+  margin-top: 0.7rem;
+  color: #5a4b33;
+}
+
+.progress-wrap {
+  margin-top: 1.35rem;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: #e8dfcf;
+  overflow: hidden;
+}
+
+.progress-bar > span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, #1d7254, #319b76);
+  transition: width 200ms ease;
+}
+
+.progress-text {
+  margin-top: 0.45rem;
+  color: #355746;
+  font-weight: 600;
+}
+
+.list {
+  list-style: none;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.list-item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: start;
+  padding: 0.9rem;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid #d9ccb7;
+  border-radius: 12px;
+}
+
+.list-item input {
+  margin-top: 0.16rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: #1d7254;
+}
+
+.list-item label {
+  display: grid;
+  gap: 0.18rem;
+  cursor: pointer;
+}
+
+.list-item strong {
+  color: #2b210f;
+  font-size: 1rem;
+}
+
+.list-item span {
+  color: #5b4d37;
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+
+input:focus-visible,
+label:focus-visible {
+  outline: 3px solid #1264a3;
+  outline-offset: 2px;
+  border-radius: 5px;
+}
+
+@media (max-width: 560px) {
+  .panel {
+    padding: 1.4rem 1rem;
   }
-  to {
-    transform: rotate(360deg);
+
+  .list-item {
+    padding: 0.75rem;
   }
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
-}
-
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
 }
